@@ -6,8 +6,8 @@ Institución Educativa Fe y Alegría Aures
 ![Automovil Casero](https://github.com/fyaangiemanco5/fya81materiales/blob/main/ll.jpg)
 **Por:**
 
-1.
- Angie Manco :  Jefe De Plataforma
+1.Angie Manco :  Jefe De Plataforma
+
 2. Harold Osorio :  Diseñador
 
 *Materia*:
