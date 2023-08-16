@@ -1,4 +1,4 @@
-                                                         *istoria del Automóvil
+                                                         *Historia del Automóvil
 
  El primer vehículo propulsado por vapor fue diseñado, y posiblemente construido, por Ferdinand Verbiest en 1672​. En 1860 Etienne Lenoir patentó el primer vehículo por motor de combustión interna con gasolina. Se puede dividir la evolución en una serie de etapas marcadas por los principales hitos tecnológicos.
  
